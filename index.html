@@ -104,7 +104,7 @@
           data-outcome="In active development.">
           <div class="card-accent"></div>
           <div class="card-body">
-            <img src="Images/Projects/WebApp/Architecture.svg" alt="Web application architecture diagram" class="card-logo">
+            <img src="Images/Projects/WebApp/Architecture.svg" alt="Web application" class="card-logo">
             <h3>Full-Stack Web Application (In Development)</h3>
             <p class="card-company">Personal Project</p>
             <p class="card-desc">Multi-user web app built solo: React and TypeScript frontend, FastAPI and PostgreSQL backend, background worker, row-level security, passkeys and CI/CD.</p>
@@ -137,6 +137,28 @@
           <div class="card-footer"><span class="card-cta">View Project →</span></div>
         </div>
 
+        <!-- Project: EEG study of short-form video and caffeine -->
+        <div class="project-card" tabindex="0"
+          data-title="EEG Study: Short-Form Video, Caffeine and Attention"
+          data-company="University of Canterbury — ENME 451/663 Biomechanics"
+          data-desc="A team of five designed and ran a single-participant EEG experiment on how short-form video and caffeine affect sustained attention during a simulated academic day. A 64-channel EEG cap recorded brain activity during three 225-trial Sustained Attention to Response Tasks (SARTs): a baseline, one after 37 minutes of scrolling Instagram Reels, and one after an energy drink containing caffeine. Alpha and theta band power and SART behaviour after each condition were compared with the participant's own baseline. The study was reported as a descriptive single-case comparison, not a test of statistical significance."
+          data-tags="EEG,Signal Processing,Python,Experimental Design,Literature Review,Research"
+          data-github=""
+          data-logo="Images/Projects/EEG/EEGStudy.png"
+          data-responsibilities="Wrote the literature review, covering sustained attention and the SART, EEG markers of attention, short-form video and attention, caffeine and EEG, and EEG analysis guidance|Co-wrote the methods, including the single-case design, the fixed-order session, and the SART measures (commission errors, response time, response time variability, sensitivity and anticipatory responses)|Used the literature to set the design: fixing the alpha and theta bands before analysis, timing the post-caffeine test, and reading commission errors alongside response time|Worked in a team of five with sections assigned by author, and reviewed the limitations of a one-participant, fixed-order design"
+          data-learnings="How to design an experiment around its limits: a single participant and a fixed condition order confound condition with time of day, time on task and practice, so the results can only be described, not generalised|Why behavioural measures need care: faster responding raises commission errors without any change in attention, so errors have to be read alongside response time and sensitivity|How EEG band power is interpreted, including why a whole-head median is weaker than posterior alpha or frontal theta, and why band power cannot isolate one cognitive process|The value of reporting preprocessing and limitations in full, in line with EEG reporting guidelines"
+          data-outcome="After 37 minutes of Reels, median alpha and theta band power both rose by about 23% (alpha 0.567 to 0.697, theta 1.08 to 1.33). Mean go-trial response time fell from 188.3 to 140.9 ms, commission errors rose from 4 to 7 of 25, sensitivity fell from 3.75 to 2.99, and anticipatory responses rose from 4.5% to 34.7%. After the energy drink, alpha and theta returned to near baseline (0.570 and 1.11) while behaviour only partly recovered (164.1 ms, sensitivity 3.24). With one participant and no placebo or counterbalancing, these are descriptive changes within one person, not evidence of a general effect.">
+          <div class="card-accent"></div>
+          <div class="card-body">
+            <img src="Images/Projects/EEG/EEGStudy.png" alt="EEG spectrogram from the attention study" class="card-logo">
+            <h3>EEG Study: Short-Form Video, Caffeine and Attention</h3>
+            <p class="card-company">University of Canterbury — ENME 451/663 Biomechanics</p>
+            <p class="card-desc">Team EEG experiment on sustained attention. About 37 minutes of Reels raised alpha and theta power by around 23% and made responses faster but less accurate; caffeine brought EEG back near baseline.</p>
+            <div class="card-tags"><span>EEG</span><span>Signal Processing</span><span>Experimental Design</span><span>Research</span></div>
+          </div>
+          <div class="card-footer"><span class="card-cta">View Project →</span></div>
+        </div>
+
         <!-- Project: Custom Hip Implant Tools -->
         <div class="project-card" tabindex="0"
           data-title="Custom Hip Implant Approachability Tools"
@@ -155,6 +177,28 @@
             <p class="card-company">Zimmer Biomet — Ossis</p>
             <p class="card-desc">Developed design tools now integrated into all custom hip implant workflows at a Fortune 500 medical device company.</p>
             <div class="card-tags"><span>Organic CAD</span><span>R & D</span><span>Documentation</span><span>3D Scanning</span><span>Medical Device</span></div>
+          </div>
+          <div class="card-footer"><span class="card-cta">View Project →</span></div>
+        </div>
+
+        <!-- Project: 6-DOF Coffee Making Robot -->
+        <div class="project-card" tabindex="0"
+          data-title="6-DOF Coffee Making Robot"
+          data-company="University of Canterbury — ENMT482 Manipulators"
+          data-desc="A team of three programmed a Universal Robots UR5, a six-axis collaborative arm, to make an espresso on a laboratory coffee cart. The robot swaps between three tools (a portafilter tool, a grinder actuator tool and a cup gripper) to complete 22 tasks: grinding, dosing 20 g of grounds, distributing and tamping them, brewing 32 g of water, and serving the cup. Every contact pose was calculated from points surveyed in the robot base frame and in each fixture's own frame using homogeneous transforms, then tuned on the real robot. The final report also compared the robot against a human barista in a time-and-motion study and a financial analysis."
+          data-tags="Python,RoboDK,UR5,Kinematics,Homogeneous Transforms,Robotics"
+          data-github="https://github.com/jaimeuydebaron/6-DOF-Coffee-Making-Robot"
+          data-logo="Images/Projects/CoffeeRobot/CoffeeRobot.jpg"
+          data-responsibilities="Calculated each task pose by chaining the fixture frame, the task point and the inverse tool offset, with fixture frames found from surveyed points in two frames|Corrected calculated poses with small offsets in each fixture's own axes, and tilted about the tool tip so the contact point stayed fixed|Chose motion types for each move: MoveJ for transits between stations, MoveL for every approach, contact and retreat|Built stepped arcs for the dosing lever (with scale feedback), the distribution rotor and the group head twist|Avoided a wrist singularity in the cup carry and kept the whole run in one arm configuration|Split the program into one module per task with shared helper functions, so each task could be tested and tuned on its own|Reordered tasks and removed redundant via points to cut run time|Timed the robot against a human barista and costed both options to make a buy or don't-buy recommendation"
+          data-learnings="Defining poses in each fixture's frame made corrections predictable, because a fine tune kept its meaning along the fixture's own axes|A straight line in task space is not always a safe path, so motion type and inverse kinematics solution choice decide how the joints actually move|Simulation placed every target exactly but could not model contact forces or lever flips, so those values were kept as visible tunables and tuned on the hardware|Following the same build order for every contact (calculate the pose, map the tool axes, tilt to clear fixtures, pick a configuration) kept the work consistent across 22 tasks"
+          data-outcome="The final program completed tasks a to v in one run of 14 minutes 52 seconds with no collisions or intervention, dispensing 20.0 g of grounds and 31.4 g of water. The first full attempt had completed only 17 of 22 tasks in 17 minutes, so task reordering and via point clean-up made the difference. In the time-and-motion study the robot took 891.8 s per cup against a barista's 178 s, mostly from tool changes. The financial analysis found it would not pay back at that speed, and showed that a cycle of about 272 s would repay the $45,000 cost within 5 years, so the report recommended against buying it.">
+          <div class="card-accent"></div>
+          <div class="card-body">
+            <img src="Images/Projects/CoffeeRobot/CoffeeRobot.jpg" alt="UR5 coffee making robot" class="card-logo">
+            <h3>6-DOF Coffee Making Robot</h3>
+            <p class="card-company">University of Canterbury — ENMT482 Manipulators</p>
+            <p class="card-desc">Programmed a UR5 arm to make an espresso end to end. Full 22-task run in 14 min 52 s with no collisions, plus a time-and-motion and financial study against a human barista.</p>
+            <div class="card-tags"><span>Python</span><span>RoboDK</span><span>Kinematics</span><span>UR5</span><span>Robotics</span></div>
           </div>
           <div class="card-footer"><span class="card-cta">View Project →</span></div>
         </div>
@@ -294,7 +338,7 @@
           <div class="card-footer"><span class="card-cta">View Project →</span></div>
         </div>
 
-        <!-- Project: Hackberry Prosthetic Arm -->
+        <!-- Project: Hackberry Prosthetic Arm
         <div class="project-card" tabindex="0"
           data-title="Hackberry Prosthetic Arm"
           data-company="UC BioMed"
@@ -312,7 +356,7 @@
             <div class="card-tags"><span>DfAM</span><span>Embedded Systems</span></div>
           </div>
           <div class="card-footer"><span class="card-cta">View Project →</span></div>
-        </div>
+        </div> -->
 
         <!-- Project: CNC Pick-and-Place
         <div class="project-card" tabindex="0"
