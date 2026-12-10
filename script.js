@@ -276,7 +276,7 @@ function openExtracurrModal(card) {
     ${logoHtml}
 
     <h2>${title}</h2>
-    <p class="modal-company">${role} &nbsp;·&nbsp; ${dates}</p>
+    <p class="modal-company">${role}${dates ? ' &nbsp;·&nbsp; ' + dates : ''}</p>
 
     ${desc ? '<p class="modal-outcome-label">About the Club</p>' : ''}
     ${desc ? `<p class="modal-desc">${desc}</p>` : ''}
