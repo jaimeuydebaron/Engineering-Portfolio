@@ -47,7 +47,7 @@
       <p class="hero-eyebrow">Portfolio</p>
       <h1 class="hero-name">Jaime<br/>Uy De Baron</h1>
       <p class="hero-tagline">
-        Assistant Analyst&nbsp;@&nbsp;Forsyth Barr&nbsp;&nbsp;|&nbsp;&nbsp;Ex Zimmer Biomet<br/>Final Year Mechatronics Engineering&nbsp;@&nbsp;The University of Canterbury
+        Graduate Mechatronics Engineer with First Class Honours&nbsp;@&nbsp;The University of Canterbury
       </p>
       <div class="hero-links">
         <a href="mailto:j.uydebaron@gmail.com" class="hero-icon-link" aria-label="Email">
@@ -77,9 +77,9 @@
           <img src="Images/About/Profile-Photo.jpg" alt="Profile Photo" class="about-photo">
         </div>
         <div class="about-bio">
-          <p>I'm a final-year Mechatronics Engineering student at the University of Canterbury with a passion for impactful industries. My two guiding principles are effect meaningful change and be part of bigger things.Most recently, I've worked in medtech, a space where excellence directly improves people's lives. I've worked across orthopaedic implant design at Zimmer Biomet, cancer research at the University of Otago, and equity markets at Forsyth Barr, bringing the same motivation to every environment: the need to make a tangible impact.</p>
-          <p>Outside of engineering, I lead student organisations, run ultramarathons for charity, and coordinate disaster relief efforts. I'm at my best in fast-moving environments where I can see the direct impact of my work.</p>
-          <p>Currently, I am seeking graduate-level positions in the broader engineering industry where I can make a real difference to both people's lives and the world.</p>
+          <p>I'm a Graduate Mechatronics Engineer from the University of Canterbury (First Class Honours) with a passion for deep-tech. My two guiding principles are to effect meaningful change and to be part of bigger things. I've worked across orthopaedic implant design at Zimmer Biomet, cancer research at the University of Otago, equity markets at Forsyth Barr, and customer success at Partly, bringing the same motivation to every environment: the need to make a tangible impact.</p>
+          <p>Outside of engineering, I led student organisations, ran ultramarathons for charity, and coordinated disaster relief efforts. I'm at my best in fast-moving environments where I can see the direct impact of my work.</p>
+          <p>I'm seeking opportunities in high-impact startups where I can contribute to industry-first products and change people's lives for the better.</p>
         </div>
       </div>
     </div>
@@ -91,6 +91,28 @@
       <p class="section-sub">Click any card to see full details, photos, and links.</p>
       <div class="projects-grid">
 
+        <!-- Project: Full-Stack Web Application (in development) -->
+        <div class="project-card" tabindex="0"
+          data-title="Full-Stack Web Application (In Development)"
+          data-company="Personal Project"
+          data-desc="A multi-user web application that I am designing and building solo. It has a React and TypeScript frontend, a FastAPI and PostgreSQL backend, and a separate background worker for scheduled jobs and third-party API integrations. The project is not public yet."
+          data-tags="React,TypeScript,Python,FastAPI,PostgreSQL,CI/CD"
+          data-github=""
+          data-logo="Images/Projects/WebApp/Architecture.svg"
+          data-responsibilities="Designed the architecture end to end, with layers that only call downwards and one job per file|Enforced per-user data isolation with PostgreSQL row-level security|Built sign-in with password, two-factor authentication and passkeys, with encrypted secrets and rate limits|Built a job queue and worker for scheduled background syncs and third-party API integrations|Set up automated testing and a CI/CD pipeline that deploys to production|Keep a numbered decisions log, with design rules enforced in code"
+          data-learnings="Designing for security and data integrity from day one|Keeping a large codebase maintainable through strict modularity and documentation|Running background jobs reliably, with retries and isolated failures|Working in small steps with automated tests and checks before anything ships"
+          data-outcome="In active development.">
+          <div class="card-accent"></div>
+          <div class="card-body">
+            <img src="Images/Projects/WebApp/Architecture.svg" alt="Web application architecture diagram" class="card-logo">
+            <h3>Full-Stack Web Application (In Development)</h3>
+            <p class="card-company">Personal Project</p>
+            <p class="card-desc">Multi-user web app built solo: React and TypeScript frontend, FastAPI and PostgreSQL backend, background worker, row-level security, passkeys and CI/CD.</p>
+            <div class="card-tags"><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>CI/CD</span></div>
+          </div>
+          <div class="card-footer"><span class="card-cta">View Project →</span></div>
+        </div>
+
         <!-- Project: Histology-Radiology -->
         <div class="project-card" tabindex="0"
           data-title="Histology-Radiology Co-location"
@@ -101,7 +123,7 @@
           data-publication="https://pubmed.ncbi.nlm.nih.gov/42507304/"
           data-logo="Images/Projects/FHR/FHRBone.png"
           data-gallery="Images/Projects/FHR/FHRBlandAltman.png"
-          data-responsibilities="Comprehensive literature review of previous methods and results|Segmentation of historical and current CT scans|Developing M2 following the candidate's specification|Ideating and programming M3|Testing methods M2 and M3 with canine specimens|Detailed documentation of work, thoughts, and development progress|Published in the Journal of Physical and Engineering Sciences in Medicine"
+          data-responsibilities="Comprehensive literature review of previous methods and results|Segmentation of historical and current CT scans|Developing M2 following the candidate's specification|Ideating and programming M3|Testing methods M2 and M3 with canine specimens|Detailed documentation of work, thoughts, and development progress|Authored a manuscript, published in Physical and Engineering Sciences in Medicine"
           data-learnings="Medical terminology and operational procedure for tumour resection|Specimen handling and testing procedure in a regulated environment|Mathematical methods replicated in Python to calculate scan location|Segmentation philosophies and methods"
           data-outcome="During testing of canine dog bone samples, M1 produced a mean error of 0.12 (± 1.7) mm, M2 produced 0.06 (± 1.9) mm, while M3 produced 0.02 (± 1.5) mm. Mean errors were of similar magnitude to 3D registration error reported in histology co-registration frameworks for other tissues. This study supports a simple, low-cost opportunity for use of digital histology images to support bone sarcoma radiology interpretation and treatment planning.">
           <div class="card-accent"></div>
@@ -109,7 +131,7 @@
             <img src="Images/Projects/FHR/FHRBone.png" alt="Histology-Radiology Co-location" class="card-logo">
             <h3>Histology-Radiology Co-location</h3>
             <p class="card-company">University of Otago</p>
-            <p class="card-desc">Novel method (M3) for tumour margin assessment achieving 0.02 mm mean error. Manuscript submitted for journal publication.</p>
+            <p class="card-desc">Novel method (M3) for tumour margin assessment achieving 0.02 mm mean error. Manuscript published in Physical and Engineering Sciences in Medicine.</p>
             <div class="card-tags"><span>Python</span><span>CT Imaging</span><span>Segmentation</span><span>Data Analysis</span><span>Manuscript Writing</span></div>
           </div>
           <div class="card-footer"><span class="card-cta">View Project →</span></div>
@@ -123,7 +145,7 @@
           data-tags="SolidWORKS,Geomagic Freeform,3D Scanning,Python,Medical Device"
           data-github=""
           data-logo="Images/Projects/ZB/Zimmer_Biomet_Holdings_Logo.jpg"
-          data-responsibilities="Analyzed 500 historical surgical cases to identify trends influencing screw approachability|Developed quantitative approachability models tailored to each surgical approach|Validated models against active, work-in-progress implant designs|Produced comprehensive documentation outlining methodology, tool usage, and integration of future datapoints|Conducted 3D scanning of manufactured implants to assess underbuilding and established acceptable tolerances with suppliers"
+          data-responsibilities="Analyzed 400 historical surgical cases to identify trends influencing screw approachability|Developed quantitative approachability models tailored to each surgical approach|Validated models against active, work-in-progress implant designs|Produced comprehensive documentation outlining methodology, tool usage, and integration of future datapoints|Led a 40+ case 3D-scan study of printed titanium implants to set an underbuild tolerance with manufacturers"
           data-learnings="Strengthened understanding of structured R&D processes within a regulated medical device environment|Led development of a novel analytical tool in an area with no prior literature|Recognized the critical role of rigorous documentation for scalability and long-term usability|Gained insight into the orthopedic implant market and its key industry players|Developed a deeper understanding of orthopedic design philosophies and surgical constraints"
           data-outcome="Implemented a design tool now integrated into all future custom implant workflows. Enabled real-time visualization of screw approachability during design review. Validated model predictions against previously identified approachability regions, demonstrating strong alignment with historical expert assessments.">
           <div class="card-accent"></div>
@@ -141,19 +163,19 @@
         <div class="project-card" tabindex="0"
           data-title="Automated Medical Device Reprocessing"
           data-company="Fisher &amp; Paykel Healthcare — Honours Project"
-          data-desc="Fisher &amp; Paykel Healthcare is a New Zealand-based global leader in the design and manufacture of medical devices for respiratory care, acute care, and obstructive sleep apnea treatment. With over 50 years of experience in health technology innovation, the company challenged our team to design, build, and test a holistic medical device reprocessing machine. The project focused on reducing the manual labour required in current reprocessing workflows while accurately replicating validated cleaning and reprocessing methods for multi-use products. The system was designed to support future validation against relevant international standards, ensuring consistency, reliability, and alignment with medical device reprocessing requirements."
+          data-desc="Fisher &amp; Paykel Healthcare is a New Zealand-based global leader in the design and manufacture of medical devices for respiratory care, acute care, and obstructive sleep apnea treatment. With over 50 years of experience in health technology innovation, the company challenged our team of five to design, build, and test a holistic medical device reprocessing machine. The project focused on reducing the manual labour required in current reprocessing workflows while accurately replicating validated cleaning and reprocessing methods for multi-use products. The system was designed to support future validation against relevant international standards, ensuring consistency, reliability, and alignment with medical device reprocessing requirements."
           data-tags="Automation,Mechanical Design,Systems Engineering,Medical Device,Prototyping"
           data-github=""
           data-logo="Images/Projects/FYP/FPHlogo.png"
-          data-responsibilities="Coordinated administrative aspects of the project, including liaising with the client, supervisors, and team members to organise meetings and maintain communication.|Ideated concepts for the automatic singulation of disinfectant wipes from variable packaging formats.|Designed, prototyped, and tested mechanisms for disinfectant wipe singulation.|Produced detailed engineering drawings for key components, including the machine frame and wipe block."
+          data-responsibilities="Led a team of five as Team Lead, liaising with the client, supervisors, and team members to organise meetings and maintain communication.|Pioneered an automated singulator for disinfectant wipes that preserves moisture and structural integrity.|Ideated concepts for the automatic singulation of disinfectant wipes from variable packaging formats.|Designed, prototyped, and tested mechanisms for disinfectant wipe singulation.|Produced detailed engineering drawings for key components, including the machine frame and wipe block."
           data-learnings="Strengthened rapid prototyping techniques and functional testing parameter selection to determine design flaws|Strengthened my understanding of collaborative engineering environments and how interdependent project timelines affect overall progress.|Developed a stronger appreciation of end-to-end product requirements, from concept development through to validation considerations.|Deepened my understanding of mechanical integration within automated medical device reprocessing systems."
-          data-outcome="The project is currently in progress, with ongoing design, testing, and refinement of the reprocessing system.">
+          data-outcome="Personal award: Project Management Excellence Award (UC Final Year Project Awards). Team award: Outstanding Prototype Development Award (UC Final Year Project Awards).">
           <div class="card-accent"></div>
           <div class="card-body">
             <img src="Images/Projects/FYP/FPHlogo.png" alt="Fisher &amp; Paykel Healthcare" class="card-logo">
             <h3>Automated Medical Device Reprocessing</h3>
             <p class="card-company">Fisher &amp; Paykel Healthcare — Honours Project</p>
-            <p class="card-desc">Designing and testing an automated medical device reprocessing system to reduce manual labour and improve workflow consistency.</p>
+            <p class="card-desc">Led a team of five to build an autonomous medical device reprocessing system. Winner of the Project Management Excellence and Outstanding Prototype Development awards.</p>
             <div class="card-tags"><span>Automation</span><span>Mechanical Design</span><span>Medical Device</span></div>
           </div>
           <div class="card-footer"><span class="card-cta">View Project →</span></div>
@@ -328,15 +350,36 @@
           <div class="timeline-content">
             <div class="timeline-header">
               <div>
+                <h3 class="timeline-role">Customer Success Manager</h3>
+                <p class="timeline-company">Partly, Christchurch</p>
+              </div>
+              <span class="timeline-dates">Nov 2026 – Dec 2026</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Managed the customer help desk, resolving product queries and support tickets.</li>
+              <li>Onboarded and trained collision repairers on the product.</li>
+              <li>Escalated software bugs and feature requests to engineering to inform product development.</li>
+              <li>Resolved support cases for our largest domestic client, using end-to-end product knowledge.</li>
+              <li>Improved new-hire onboarding through structured feedback in my first week.</li>
+              <li>Role ended during the probation period due to a company restructure.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
                 <h3 class="timeline-role">Design Engineer Intern</h3>
                 <p class="timeline-company">Zimmer Biomet — Ossis Custom Hip Division</p>
               </div>
               <span class="timeline-dates">Nov 2025 – Feb 2026</span>
             </div>
             <ul class="timeline-bullets">
-              <li>Developed standardised reference tools to enhance custom hip implant design, focusing on flange placement and screw trajectory for minimal-incision approaches.</li>
-              <li>Analysed 400+ total hip arthroplasty cases to quantify average skin depth across surgical approaches, informing accessibility constraints.</li>
-              <li>Conducted 3D scanning and mesh analysis of post-print titanium implants to establish evidence-based underbuild tolerances with manufacturing partners.</li>
+              <li>Developed standardised reference tools for flange placement and screw trajectory in custom hip implants, drawing on 400 prior cases.</li>
+              <li>Analysed 400 total hip arthroplasty cases to quantify average skin depth across surgical approaches, informing accessibility constraints.</li>
+              <li>Led a 40+ case 3D-scan study of printed titanium implants to set an underbuild tolerance with manufacturers.</li>
               <li>Gained broad exposure to orthopaedic implant design principles across hip, knee, and shoulder product lines.</li>
             </ul>
           </div>
@@ -355,7 +398,7 @@
             <ul class="timeline-bullets">
               <li>Developed a methodology to improve tumour margin assessment by correlating high-resolution histology with low-resolution CT imaging.</li>
               <li>Proposed and validated a novel method (M3) achieving a mean error of 0.02 mm — superior to prior techniques at 0.12 mm and 0.06 mm.</li>
-              <li>Authored a scientific manuscript currently in revision for publication in the Australian College of Physicists, Engineers, and Scientists in Medicine journal.</li>
+              <li>Authored a scientific manuscript detailing methodology and results, published in Physical and Engineering Sciences in Medicine.</li>
             </ul>
           </div>
         </div>
@@ -368,12 +411,12 @@
                 <h3 class="timeline-role">Assistant Analyst</h3>
                 <p class="timeline-company">Forsyth Barr Investment Bank</p>
               </div>
-              <span class="timeline-dates">Dec 2023 – Present</span>
+              <span class="timeline-dates">Dec 2023 – Nov 2026</span>
             </div>
             <ul class="timeline-bullets">
-              <li>Author of the Morning News Summary — a published daily briefing on overnight global equity activity covering earnings releases, macro drivers, and stock movements.</li>
-              <li>Conduct research across US, European, Asian, and Australian markets; deliver concise briefings for an 8:00 am adviser meeting.</li>
-              <li>Maintain and optimise complex Excel-based databases tracking domestic equities and historical share price data for adviser and external use.</li>
+              <li>Authored the Morning News Summary, a published briefing on overnight global equity activity.</li>
+              <li>Conducted research across US, European, Asian, and Australian markets; synthesised analyst reports on key holdings and delivered concise briefings for adviser meetings.</li>
+              <li>Maintained Excel databases of domestic equities and historical share prices.</li>
             </ul>
           </div>
         </div>
@@ -451,7 +494,7 @@
           <p class="edu-degree">Bachelor of Engineering with Honours</p>
           <p class="edu-major">Mechatronics Engineering</p>
           <ul class="edu-details">
-            <li><strong>GPA:</strong> 8.20 / 9.00</li>
+            <li><strong>GPA:</strong> 8.03 / 9.00, First Class Honours</li>
             <li><strong>Scholarship:</strong> UC Hiranga Scholarship</li>
           </ul>
         </div>
@@ -484,7 +527,7 @@
         <div class="extracurr-card" tabindex="0"
           data-title="UC Mechatronics Society"
           data-role="President (Former Treasurer)"
-          data-dates="2024 – Present"
+          data-dates="2024 – 2026"
           data-logo="Images/Extracurriculars/TS/TSExec.jpg"
           data-desc="The UC Mechatronics Society provides academic, social, and industry support to students passionate in Mechatronics. This year, we have launched several new initiatives, including the nationwide UC Engineering Challenge, Internships 101, the UC Presentation Competition, the Sustainability Drive, and Meet Mechatronics, alongside our established events such as industry nights, quiz nights, and the Tron Mentors Program."
           data-gallery="Images/Extracurriculars/TS/Shield.jpg|Images/Extracurriculars/TS/Grad.jpg"
@@ -504,7 +547,7 @@
           data-logo="Images/Extracurriculars/LWL/LadsExec.jpg"
           data-desc="Lads Without Labels is a men's mental health charity founded and based in the University of Canterbury. The club focuses on eliminating the stigma surrounding men's mental health, hosting events to raise awareness and provide support. The charity also manages a support fund, which provides UC students with four free counselling sessions. Every year, we organize and host Run72, the University's largest on-campus event. Spanning 3 days, students, staff, and members of the community run laps around campus and raise money. Last year, we raised close to $100,000 that we put back into the support fund and our events."
           data-gallery="Images/Extracurriculars/LWL/J.JPEG|Images/Extracurriculars/LWL/PW.jpg|Images/Extracurriculars/LWL/R72.jpg"
-          data-bullets="Managed $200,000+ in assets.|Oversaw GST filing, charity compliance, budgeting, and financial reporting.|Contributed to brand growth and strategic expansion to additional universities.">
+          data-bullets="Managed $200,000+ in accounts.|Oversaw GST filing, charity compliance, budgeting, and financial reporting.|Contributed to brand growth and strategic expansion to additional universities.">
           <img src="Images/Extracurriculars/LWL/LadsExec.jpg" alt="Lads Without Labels team photo">
           <div class="extracurr-info">
             <h3>Lads Without Labels</h3>
@@ -516,15 +559,27 @@
         <div class="extracurr-card" tabindex="0"
           data-title="Student Volunteer Army"
           data-role="Marketing Manager (Former Treasurer)"
-          data-dates="2024 – Present"
+          data-dates="2024 – 2026"
           data-logo="Images/Extracurriculars/SVA/SVAExec.jpg"
           data-desc="The Student Volunteer Army is a student-led organisation that organizes quarterly and fortnightly events throughout the year. Our flagship event, the Big Give, brought hundreds of volunteers to Christchurch's Red Zone to revitalize the earthquake-devastated area. We also mobilize volunteers for disaster relief efforts, including flood relief in the Hawkes Bay, Nelson, and Banks Peninsula, alongside wildfire relief in Kaikōura."
           data-gallery="Images/Extracurriculars/SVA/BG.JPG|Images/Extracurriculars/SVA/Camp1.JPG"
-          data-bullets="Managed $30,000 in assets and finance operations before transitioning to marketing leadership.|Coordinated disaster relief operations across Nelson, Hawke's Bay, and Banks Peninsula.|Directed marketing for large-scale initiatives including the Big Give — 500 volunteers mobilised.|Raised $2,400 for flood victims in Wairoa.">
+          data-bullets="Managed $30,000 in accounts before transitioning to marketing leadership.|Coordinated disaster relief operations across Nelson, Hawke's Bay, and Banks Peninsula.|Directed event marketing, culminating in 500,000+ impressions and 800+ new followers in 2026.|Directed marketing for large-scale initiatives including the Big Give — 500 volunteers mobilised.|Raised $2,400 for flood victims in Wairoa.">
           <img src="Images/Extracurriculars/SVA/SVAExec.jpg" alt="Student Volunteer Army team photo">
           <div class="extracurr-info">
             <h3>Student Volunteer Army</h3>
             <p class="extracurr-role">Marketing Manager</p>
+            <span class="card-cta">View →</span>
+          </div>
+        </div>
+
+        <div class="extracurr-card" tabindex="0"
+          data-title="Canterbury Mountaineering Club"
+          data-role="Publications Manager"
+          data-bullets="Write the club's monthly newsletter.|Support committee operations.">
+          <div class="extracurr-photo-placeholder"><span>Photo coming soon</span></div>
+          <div class="extracurr-info">
+            <h3>Canterbury Mountaineering Club</h3>
+            <p class="extracurr-role">Publications Manager</p>
             <span class="card-cta">View →</span>
           </div>
         </div>
@@ -537,7 +592,7 @@
   <footer id="contact">
     <div class="container">
       <h2 class="footer-heading">Get In Touch</h2>
-      <p class="footer-sub">Open to opportunities in biomedical engineering, robotics, and research.</p>
+      <p class="footer-sub">Open to opportunities in high-impact deep-tech startups.</p>
       <div class="contact-links">
         <a href="mailto:j.uydebaron@gmail.com" class="contact-item">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
